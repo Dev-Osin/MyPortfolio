@@ -186,7 +186,7 @@ export const portfolioData: Record<Locale, PortfolioData> = {
       email: "aminebouaouda4@gmail.com",
       github: "https://github.com/aminebouaouda02",
       linkedin: "https://www.linkedin.com/in/amine-bouaouda",
-      bio: "Master's student in Big Data & Internet of Things (BDIoT) at ENSAM Casablanca, focused on Data Engineering and applied AI. I build end-to-end systems: real-time Big Data pipelines (Kafka, Spark, Hadoop), machine-learning models (Transformers, NLP), and deployed LLM systems — an autonomous Text-to-SQL agent, an internship observatory running on Microsoft Azure, and a legal RAG assistant over the Moroccan Labor Code — always tested, documented, and shipped in small verified steps.",
+      bio: "ster's student in Big Data & Internet of Things (BDIoT) at ENSAM Casablanca, focused on Data Engineering and applied AI. I build end-to-end systems: real-time Big Data pipelines (Kafka, Spark, Hadoop), machine-learning models (Transformers, NLP), and deployed LLM systems — an autonomous Text-to-SQL agent, an internship observatory running on Microsoft Azure, and a legal RAG assistant over the Moroccan Labor Code — always tested, documented, and shipped in small verified steps.",
       resumeUrl: "/cv-amine-bouaouda.pdf",
       avatar: "/avatar.jpg",
       statusActivity: "Final-year Master's student in Big Data & IoT — open to PFE internships from February 2027",
