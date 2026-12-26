@@ -35,7 +35,7 @@ All content — bio, projects, skills, certifications, timeline, UI strings in b
 
 [`data/portfolioData.ts`](./data/portfolioData.ts)
 
-Project screenshots are in `public/projects/`, the downloadable CV is `public/cv-amine-bouaouda.pdf`.
+Project screenshots are in `public/projects/`, the downloadable CV is `public/cv-dev-osin.pdf`.
 
 ## Contact
 
