@@ -181,7 +181,7 @@ export const portfolioData: Record<Locale, PortfolioData> = {
       name: "DEV OSIN",
       handle: "@aminebouaouda02",
       role: "Data Science, Data Engineering & AI | Final-year Master's in Big Data & IoT @ ENSAM Casablanca",
-      statusBadge: "Master's @ ENSAM Casablanca • Open to a 6-month PFE internship in Data & AI — Feb 2027",
+      statusBadge: "ter's @ ENSAM Casablanca • Open to a 6-month PFE internship in Data & AI — Feb 2027",
       location: "Casablanca, Morocco",
       email: "aminebouaouda4@gmail.com",
       github: "https://github.com/aminebouaouda02",
