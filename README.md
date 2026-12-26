@@ -1,8 +1,8 @@
-# Amine Bouaouda — Portfolio
+# DEV OSIN — Portfolio
 
 Personal portfolio of **Amine Bouaouda**, final-year Master's student in Big Data & IoT at ENSAM Casablanca, focused on Data Science, Data Engineering & AI.
 
-Live at **[aminebouaouda.me](https://www.aminebouaouda.me)** — bilingual (EN/FR), with deployed projects, live demos, and measured results: an agentic Text-to-SQL analyst, PFE Radar on Microsoft Azure, a legal RAG assistant over the Moroccan Labor Code, VLM balance-sheet extraction, and the TalentScope Maroc Power BI dashboard.
+Live at **[DEV OSIN.me](https://my-portfolio-seven-zeta-u3vbb5zozq.vercel.app/#skills)** — bilingual (EN/FR), with deployed projects, live demos, and measured results: an agentic Text-to-SQL analyst, PFE Radar on Microsoft Azure, a legal RAG assistant over the Moroccan Labor Code, VLM balance-sheet extraction, and the TalentScope Maroc Power BI dashboard.
 
 Open to a **6-month PFE internship in Data & AI from February 2027** (Casablanca).
 
@@ -39,6 +39,5 @@ Project screenshots are in `public/projects/`, the downloadable CV is `public/cv
 
 ## Contact
 
-- Email: aminebouaouda4@gmail.com
-- LinkedIn: [linkedin.com/in/amine-bouaouda](https://www.linkedin.com/in/amine-bouaouda)
-- GitHub: [github.com/aminebouaouda02](https://github.com/aminebouaouda02)
+- Email: hocinalhour@gmail.com
+- GitHub: [github.com/aminebouaouda02](https://github.com/Dev-Osin)
