@@ -182,7 +182,7 @@ export const portfolioData: Record<Locale, PortfolioData> = {
       handle: "@aminebouaouda02",
       role: "Cybersecurity, Software Engineering & Full-Stack Developer | Final-year Master's in Big Data & IoT @ ENSAM Casablanca",
       statusBadge: "M.Sc. in CyberSec & SoftEng • Marrakech • Full-Stack Developer — Feb 2027",
-      location: "Casablanca, Morocco",
+      location: "Marrakech, Morocco",
       email: "aminebouaouda4@gmail.com",
       github: "https://github.com/aminebouaouda02",
       linkedin: "https://www.linkedin.com/in/amine-bouaouda",
