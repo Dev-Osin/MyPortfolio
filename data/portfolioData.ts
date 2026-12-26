@@ -186,7 +186,7 @@ export const portfolioData: Record<Locale, PortfolioData> = {
       email: "aminebouaouda4@gmail.com",
       github: "https://github.com/aminebouaouda02",
       linkedin: "https://www.linkedin.com/in/amine-bouaouda",
-      bio: "Master's student in Big Data & Internet of Things (BDIoT) at ENSAM Casablanca, focused on Data Engineering and applied AI. I build end-to-end systems: real-time Big Data pipelines (Kafka, Spark, Hadoop), machine-learning models (Transformers, NLP), and deployed LLM systems — an autonomous Text-to-SQL agent, an internship observatory running on Microsoft Azure, and a legal RAG assistant over the Moroccan Labor Code — always tested, documented, and shipped in small verified steps.",
+      bio: "I'm Hocine, a Moroccan Cybersecurity specialist and builder combining Software Engineering, Full-Stack development, and applied AI with a security-first mindset. Most of my work lives in Linux terminals—hardening infrastructures, analyzing threat surfaces, auditing APIs, and automating defensive and offensive security workflows. Alongside security, I architect resilient end-to-end systems—from real-time Big Data pipelines (Kafka, Spark, Hadoop) and Azure deployments to hardened LLM applications like an autonomous Text-to-SQL agent and a legal RAG assistant over the Moroccan Labor Code. Every system I build is threat-modeled, tested, documented, and shipped in small verified steps.",
       resumeUrl: "/cv-amine-bouaouda.pdf",
       avatar: "/avatar.jpg",
       statusActivity: "Final-year Master's student in Big Data & IoT — open to PFE internships from February 2027",
