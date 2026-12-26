@@ -186,7 +186,7 @@ export const portfolioData: Record<Locale, PortfolioData> = {
       email: "aminebouaouda4@gmail.com",
       github: "https://github.com/aminebouaouda02",
       linkedin: "https://www.linkedin.com/in/amine-bouaouda",
-      bio: "I'm Hoka, Spaus Texry system I build is threat-modeled, tessmall verified steps.",
+      bio: "I Hoka, Spauss.",
       resumeUrl: "/cv-amine-bouaouda.pdf",
       avatar: "/avatar.jpg",
       statusActivity: "Final-year Master's student in Big Data & IoT — open to PFE internships from February 2027",
