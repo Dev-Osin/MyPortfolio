@@ -23,27 +23,27 @@ export const metadata: Metadata = {
     "Microsoft Azure",
     "Machine Learning",
   ],
-  authors: [{ name: "Amine Bouaouda" }],
-  creator: "Amine Bouaouda",
+  authors: [{ name: "DEV OSIN" }],
+  creator: "DEV OSIN",
   openGraph: {
     type: "website",
     locale: "en_US",
     alternateLocale: ["fr_FR"],
     url: "https://www.aminebouaouda.me",
-    title: "Amine Bouaouda — Data Science, Data Engineering & AI",
+    title: "DEV OSIN — Data Science, Data Engineering & AI",
     description:
       "Final-year Master's student in Big Data & IoT at ENSAM Casablanca. Deployed Data & AI systems with live demos and measured results. Open to a 6-month PFE internship from February 2027.",
-    siteName: "Amine Bouaouda",
+    siteName: "DEV OSIN",
     images: [
       {
         url: "/avatar.jpg",
-        alt: "Amine Bouaouda",
+        alt: "DEV OSIN",
       },
     ],
   },
   twitter: {
     card: "summary",
-    title: "Amine Bouaouda — Data Science, Data Engineering & AI",
+    title: "DEV OSIN — Data Science, Data Engineering & AI",
     description:
       "Deployed Data & AI systems: Text-to-SQL agent, PFE Radar on Azure, legal RAG, VLM extraction, TalentScope Power BI. Open to a 6-month PFE internship from February 2027.",
     images: ["/avatar.jpg"],
