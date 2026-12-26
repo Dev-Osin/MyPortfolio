@@ -178,7 +178,7 @@ export interface PortfolioData {
 export const portfolioData: Record<Locale, PortfolioData> = {
   en: {
     personal: {
-      name: "Amine Bouaouda",
+      name: "DEV OSIN",
       handle: "@aminebouaouda02",
       role: "Data Science, Data Engineering & AI | Final-year Master's in Big Data & IoT @ ENSAM Casablanca",
       statusBadge: "Master's @ ENSAM Casablanca • Open to a 6-month PFE internship in Data & AI — Feb 2027",
