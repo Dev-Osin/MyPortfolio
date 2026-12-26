@@ -68,7 +68,7 @@ function PortfolioContent() {
         }}
       >
         <Terminal size={17} />
-        <span>AmineOS CLI</span>
+        <span>Dev-osin CLI</span>
         <span
           style={{
             width: "8px",
