@@ -324,7 +324,7 @@ export default function Hero({ onOpenTerminal }: HeroProps) {
 >
   <div style={{ display: "flex", alignItems: "center", gap: "0.35rem", fontSize: "0.74rem", color: "var(--text-muted)", minWidth: 0 }}>
     <CheckCircle2 size={14} color="var(--accent-cyan)" style={{ flexShrink: 0 }} />
-    <span style={{ whiteSpace: "nowrap" }}>{ui.hero.badgeDistributed}</span>
+    <span style={{ whiteSpace: "nowrap" }}>{ui.hero.badgeDistributed}test</span>
   </div>
   <div style={{ display: "flex", alignItems: "center", gap: "0.35rem", fontSize: "0.74rem", color: "var(--text-muted)", minWidth: 0 }}>
     <CheckCircle2 size={14} color="var(--accent-purple)" style={{ flexShrink: 0 }} />
