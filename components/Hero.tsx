@@ -79,15 +79,20 @@ export default function Hero({ onOpenTerminal }: HeroProps) {
             {/* Main Headline */}
             <h1
               style={{
-                fontSize: "clamp(1.7rem, 3.4vw, 2.5rem)",
+                fontSize: "clamp(1.45rem, 2.5vw, 2.1rem)",
                 fontWeight: 800,
-                letterSpacing: "-0.03em",
+                letterSpacing: "-0.025em",
                 marginBottom: "1.25rem",
-                lineHeight: 1.15,
+                lineHeight: 1.2,
+                maxWidth: "640px",
               }}
             >
-              {ui.hero.headlinePrefix}{" "}
-              <span className="gradient-text">{ui.hero.headlineAccent}</span>
+              <span style={{ display: "block", whiteSpace: "nowrap" }}>
+                {ui.hero.headlinePrefix}
+              </span>
+              <span className="gradient-text" style={{ display: "block" }}>
+                {ui.hero.headlineAccent}
+              </span>
             </h1>
 
             {/* Bio Paragraph */}
