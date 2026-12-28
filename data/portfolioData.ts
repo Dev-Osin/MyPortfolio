@@ -591,7 +591,7 @@ export const portfolioData: Record<Locale, PortfolioData> = {
         followMe: "Follow me:",
         codeFocus: "AI & ML, Big Data & IoT",
         codeMission: "Scalable distributed intelligence",
-        headlinePrefix: "Cybersecurity, Software Engineering &",
+        headlinePrefix: "Cybersecurity, Soft Engineering &",
         headlineAccent: "Full-Stack Developer",
         badgeDistributed: "Data Engineering",
         badgeML: "Data Science & AI",
