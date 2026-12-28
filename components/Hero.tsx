@@ -316,22 +316,22 @@ export default function Hero({ onOpenTerminal }: HeroProps) {
   style={{
     display: "grid",
     gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
-    gap: "0.75rem",
+    gap: "0.55rem",
     marginBottom: "1.5rem",
     paddingTop: "1rem",
     borderTop: "1px solid var(--border-subtle)",
   }}
 >
-  <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", fontSize: "0.8rem", color: "var(--text-muted)", minWidth: 0 }}>
-    <CheckCircle2 size={16} color="var(--accent-cyan)" style={{ flexShrink: 0 }} />
+  <div style={{ display: "flex", alignItems: "center", gap: "0.35rem", fontSize: "0.74rem", color: "var(--text-muted)", minWidth: 0 }}>
+    <CheckCircle2 size={14} color="var(--accent-cyan)" style={{ flexShrink: 0 }} />
     <span style={{ whiteSpace: "nowrap" }}>{ui.hero.badgeDistributed}</span>
   </div>
-  <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", fontSize: "0.8rem", color: "var(--text-muted)", minWidth: 0 }}>
-    <CheckCircle2 size={16} color="var(--accent-purple)" style={{ flexShrink: 0 }} />
+  <div style={{ display: "flex", alignItems: "center", gap: "0.35rem", fontSize: "0.74rem", color: "var(--text-muted)", minWidth: 0 }}>
+    <CheckCircle2 size={14} color="var(--accent-purple)" style={{ flexShrink: 0 }} />
     <span style={{ whiteSpace: "nowrap" }}>{ui.hero.badgeML}</span>
   </div>
-  <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", fontSize: "0.8rem", color: "var(--text-muted)", minWidth: 0 }}>
-    <CheckCircle2 size={16} color="var(--accent-blue)" style={{ flexShrink: 0 }} />
+  <div style={{ display: "flex", alignItems: "center", gap: "0.35rem", fontSize: "0.74rem", color: "var(--text-muted)", minWidth: 0 }}>
+    <CheckCircle2 size={14} color="var(--accent-blue)" style={{ flexShrink: 0 }} />
     <span style={{ whiteSpace: "nowrap" }}>{ui.hero.badgeFullstack}</span>
   </div>
 </div>
