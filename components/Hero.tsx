@@ -315,7 +315,7 @@ export default function Hero({ onOpenTerminal }: HeroProps) {
               <div
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "1fr 1fr",
+                  gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
                   gap: "0.75rem",
                   marginBottom: "1.5rem",
                   paddingTop: "1rem",
