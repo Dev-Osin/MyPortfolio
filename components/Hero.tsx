@@ -311,27 +311,30 @@ export default function Hero({ onOpenTerminal }: HeroProps) {
                 <span>{personal.statusActivity}</span>
               </div>
 
-              {/* Feature Badges Grid */}
-              <div
-                style={{
-                  display: "grid",
-                  gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
-                  gap: "0.75rem",
-                  marginBottom: "1.5rem",
-                  paddingTop: "1rem",
-                  borderTop: "1px solid var(--border-subtle)",
-                }}
-              >
-                <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", fontSize: "0.8rem", color: "var(--text-muted)" }}>
-                  <CheckCircle2 size={16} color="var(--accent-cyan)" /> {ui.hero.badgeDistributed}
-                </div>
-                <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", fontSize: "0.8rem", color: "var(--text-muted)" }}>
-                  <CheckCircle2 size={16} color="var(--accent-purple)" /> {ui.hero.badgeML}
-                </div>
-                <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", fontSize: "0.8rem", color: "var(--text-muted)" }}>
-                  <CheckCircle2 size={16} color="var(--accent-blue)" /> {ui.hero.badgeFullstack}
-                </div>
-              </div>
+{/* Feature Badges Grid */}
+<div
+  style={{
+    display: "grid",
+    gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
+    gap: "0.75rem",
+    marginBottom: "1.5rem",
+    paddingTop: "1rem",
+    borderTop: "1px solid var(--border-subtle)",
+  }}
+>
+  <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", fontSize: "0.8rem", color: "var(--text-muted)", minWidth: 0 }}>
+    <CheckCircle2 size={16} color="var(--accent-cyan)" style={{ flexShrink: 0 }} />
+    <span style={{ whiteSpace: "nowrap" }}>{ui.hero.badgeDistributed}</span>
+  </div>
+  <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", fontSize: "0.8rem", color: "var(--text-muted)", minWidth: 0 }}>
+    <CheckCircle2 size={16} color="var(--accent-purple)" style={{ flexShrink: 0 }} />
+    <span style={{ whiteSpace: "nowrap" }}>{ui.hero.badgeML}</span>
+  </div>
+  <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", fontSize: "0.8rem", color: "var(--text-muted)", minWidth: 0 }}>
+    <CheckCircle2 size={16} color="var(--accent-blue)" style={{ flexShrink: 0 }} />
+    <span style={{ whiteSpace: "nowrap" }}>{ui.hero.badgeFullstack}</span>
+  </div>
+</div>
 
               {/* Terminal Launcher Trigger Footer */}
               {onOpenTerminal && (
