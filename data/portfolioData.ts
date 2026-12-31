@@ -597,7 +597,7 @@ export const portfolioData: Record<Locale, PortfolioData> = {
         badgeML: "Data Science & AI",
         badgeFullstack: "Software Development",
         runCliBtn: "Run CLI >_",
-        liveClockCity: "Casablanca, Morocco 🇲🇦",
+        liveClockCity: "Marrakech, Morocco 🇲🇦",
       },
       projects: {
         tag: "Featured Portfolio",
