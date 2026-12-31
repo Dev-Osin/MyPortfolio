@@ -288,7 +288,7 @@ export default function Hero({ onOpenTerminal }: HeroProps) {
                     {personal.name}
                   </h3>
                   <div style={{ fontSize: "0.88rem", color: "var(--accent-cyan)", fontWeight: 600, marginBottom: "0.3rem" }}>
-                    Master BDIoT @ ENSAM Casablanca
+                    Cybersecurity & Software @ Marrakech
                   </div>
                   <div style={{ fontSize: "0.8rem", color: "var(--text-dim)", lineHeight: 1.4 }}>
                     {personal.motto}
