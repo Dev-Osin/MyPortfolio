@@ -180,7 +180,7 @@ export const portfolioData: Record<Locale, PortfolioData> = {
     personal: {
       name: "DEV OSIN",
       handle: "@aminebouaouda02",
-      role: "Cybersecurity, Software Engineering & Full-Stack Developer | Final-year Master's in Big Data & IoT @ ENSAM Casablanca",
+      role: "Cybersecurity, Software Engineering & Full-Stack Developer | Cybersecurity & Software @ Marrakech",
       statusBadge: "M.Sc. in CyberSec & SoftEng • Marrakech • Full-Stack Developer — Feb 2027",
       location: "Marrakech, Morocco",
       email: "aminebouaouda4@gmail.com",
