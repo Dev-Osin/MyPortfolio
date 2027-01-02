@@ -150,7 +150,7 @@ export default function TerminalDrawer({ isOpen, onClose }: TerminalDrawerProps)
           <div>
             📧 Email: {data.personal.email}
             <br />
-            💼 LinkedIn: {data.personal.linkedin}
+            💼 Discord: {data.personal.Discord}
             <br />
             🐙 GitHub: {data.personal.github}
           </div>
