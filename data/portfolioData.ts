@@ -185,7 +185,7 @@ export const portfolioData: Record<Locale, PortfolioData> = {
       location: "Marrakech, Morocco",
       email: "aminebouaouda4@gmail.com",
       github: "https://github.com/Dev-Osin",
-      linkedin: "https://discord.com/users/1149754450760699914",
+      discord: "https://discord.com/users/1149754450760699914",
       bio: "I'm Hocine, a Moroccan Cybersecurity specialist and builder combining Software Engineering, Full-Stack development, and applied AI with a security-first mindset. Most of my work lives in Linux terminals—hardening infrastructures, analyzing threat surfaces, auditing APIs, and automating defensive and offensive security workflows. Alongside security, I architect resilient end-to-end systems—from real-time Big Data pipelines (Kafka, Spark, Hadoop) and Azure deployments to hardened LLM applications like an autonomous Text-to-SQL agent and a legal RAG assistant over the Moroccan Labor Code. Every system I build is threat-modeled, tested, documented, and shipped in small verified steps.",
       resumeUrl: "/cv-amine-bouaouda.pdf",
       avatar: "/avatar.jpg",
