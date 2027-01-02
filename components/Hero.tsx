@@ -4,7 +4,7 @@ import React, { useState, useEffect } from "react";
 import Image from "next/image";
 import { useLanguage } from "@/context/LanguageContext";
 import { ArrowDown, Mail, Terminal, CheckCircle2, FileDown, Clock, MapPin, Briefcase, Globe } from "lucide-react";
-import { GithubIcon, LinkedinIcon } from "@/components/Icons";
+import { GithubIcon, DiscordIcon } from "@/components/Icons";
 
 interface HeroProps {
   onOpenTerminal?: () => void;
