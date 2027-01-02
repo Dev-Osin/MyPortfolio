@@ -651,7 +651,7 @@ export const portfolioData: Record<Locale, PortfolioData> = {
         directContactDesc:
           "Feel free to email me directly or copy my email address with one click.",
         viewRepos: "View Repositories →",
-        connectLinkedin: "Connect →",
+        connectDiscord: "Add / DM",
         copyBtn: "Copy",
         copiedBtn: "Copied!",
         sendMessageTitle: "Send a Message",
@@ -1169,7 +1169,7 @@ export const portfolioData: Record<Locale, PortfolioData> = {
         directContactDesc:
           "Écrivez-moi directement par email ou copiez mon adresse en un clic.",
         viewRepos: "Voir les Dépôts →",
-        connectLinkedin: "Se Connecter →",
+        connectDiscord: "Ajouter / DM",
         copyBtn: "Copier",
         copiedBtn: "Copié !",
         sendMessageTitle: "Laisser un Message",
