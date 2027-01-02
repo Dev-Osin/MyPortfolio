@@ -5,9 +5,12 @@ import { useLanguage } from "@/context/LanguageContext";
 import { Mail, Copy, Check, Send, MapPin } from "lucide-react";
 import { GithubIcon, DiscordIcon } from "@/components/Icons";
 
+const DISCORD_URL = "https://discord.com/users/1149754450760699914";
+
 export default function Contact() {
   const { data } = useLanguage();
   const { personal, ui } = data;
+  const discordUrl = (personal as { discord?: string }).discord || DISCORD_URL;
   const [copied, setCopied] = useState(false);
   const [formStatus, setFormStatus] = useState<"idle" | "submitting" | "sent">("idle");
   const [formData, setFormData] = useState({ name: "", email: "", message: "" });
@@ -34,8 +37,8 @@ export default function Contact() {
           name: formData.name,
           email: formData.email,
           message: formData.message,
-          subject: `Portfolio Contact from ${formData.name}`,
-          from_name: "Amine Portfolio",
+          subject: `DEV OSIN Contact from ${formData.name}`,
+          from_name: "DEV OSIN Portfolio",
         }),
       });
 
@@ -49,7 +52,7 @@ export default function Contact() {
         setFormStatus("idle");
         alert(result.message || "Failed to send message. Please try again.");
       }
-    } catch (error) {
+    } catch {
       setFormStatus("idle");
       alert("Network error. Please try again.");
     }
@@ -168,7 +171,7 @@ export default function Contact() {
                 </a>
 
                 <a
-                  href={personal.linkedin}
+                  href={discordUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="social-row"
@@ -184,10 +187,10 @@ export default function Contact() {
                   }}
                 >
                   <div style={{ display: "flex", alignItems: "center", gap: "0.7rem" }}>
-                    <LinkedinIcon size={18} color="var(--text-muted)" />
-                    <span style={{ fontSize: "0.92rem", fontWeight: 500 }}>LinkedIn</span>
+                    <DiscordIcon size={18} color="var(--text-muted)" />
+                    <span style={{ fontSize: "0.92rem", fontWeight: 500 }}>Discord</span>
                   </div>
-                  <span style={{ fontSize: "0.82rem", color: "var(--accent-purple)" }}>{ui.contact.connectLinkedin}</span>
+                  <span style={{ fontSize: "0.82rem", color: "var(--accent-purple)" }}>Add / DM</span>
                 </a>
 
                 <div
