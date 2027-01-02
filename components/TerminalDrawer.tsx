@@ -23,7 +23,6 @@ export default function TerminalDrawer({ isOpen, onClose }: TerminalDrawerProps)
   const terminalEndRef = useRef<HTMLDivElement | null>(null);
   const inputRef = useRef<HTMLInputElement | null>(null);
 
-
   useEffect(() => {
     if (isOpen) {
       setTimeout(() => inputRef.current?.focus(), 150);
@@ -51,21 +50,21 @@ export default function TerminalDrawer({ isOpen, onClose }: TerminalDrawerProps)
               {data.ui.terminal.commandsTitle}
             </span>
             <br />
-            • <strong style={{ color: "#38bdf8" }}>about</strong> : {data.ui.terminal.cmdAbout}
+- <strong style={{ color: "#38bdf8" }}>about</strong> : {data.ui.terminal.cmdAbout}
             <br />
-            • <strong style={{ color: "#38bdf8" }}>ensam</strong> : {data.ui.terminal.cmdEnsam}
+- <strong style={{ color: "#38bdf8" }}>ensam</strong> : {data.ui.terminal.cmdEnsam}
             <br />
-            • <strong style={{ color: "#38bdf8" }}>skills</strong> : {data.ui.terminal.cmdSkills}
+- <strong style={{ color: "#38bdf8" }}>skills</strong> : {data.ui.terminal.cmdSkills}
             <br />
-            • <strong style={{ color: "#38bdf8" }}>projects</strong> : {data.ui.terminal.cmdProjects}
+- <strong style={{ color: "#38bdf8" }}>projects</strong> : {data.ui.terminal.cmdProjects}
             <br />
-            • <strong style={{ color: "#38bdf8" }}>hadoop</strong> : {data.ui.terminal.cmdHadoop}
+- <strong style={{ color: "#38bdf8" }}>hadoop</strong> : {data.ui.terminal.cmdHadoop}
             <br />
-            • <strong style={{ color: "#38bdf8" }}>contact</strong> : {data.ui.terminal.cmdContact}
+- <strong style={{ color: "#38bdf8" }}>contact</strong> : {data.ui.terminal.cmdContact}
             <br />
-            • <strong style={{ color: "#38bdf8" }}>clear</strong> : {data.ui.terminal.cmdClear}
+- <strong style={{ color: "#38bdf8" }}>clear</strong> : {data.ui.terminal.cmdClear}
             <br />
-            • <strong style={{ color: "#38bdf8" }}>exit</strong> : {data.ui.terminal.cmdExit}
+- <strong style={{ color: "#38bdf8" }}>exit</strong> : {data.ui.terminal.cmdExit}
           </div>
         );
         break;
@@ -150,7 +149,7 @@ export default function TerminalDrawer({ isOpen, onClose }: TerminalDrawerProps)
           <div>
             📧 Email: {data.personal.email}
             <br />
-            💼 LinkedIn: {data.personal.linkedin}
+            💬 Discord: {data.personal.discord}
             <br />
             🐙 GitHub: {data.personal.github}
           </div>
@@ -218,112 +217,4 @@ export default function TerminalDrawer({ isOpen, onClose }: TerminalDrawerProps)
         <div
           style={{
             padding: "0.85rem 1.25rem",
-            background: "rgba(255, 255, 255, 0.04)",
-            borderBottom: "1px solid var(--border-subtle)",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "space-between",
-          }}
-        >
-          <div style={{ display: "flex", alignItems: "center", gap: "0.6rem" }}>
-            <div style={{ display: "flex", gap: "6px" }}>
-              <button
-                onClick={onClose}
-                style={{ width: "12px", height: "12px", borderRadius: "50%", background: "#ef4444" }}
-                aria-label="Close"
-              />
-              <div style={{ width: "12px", height: "12px", borderRadius: "50%", background: "#f59e0b" }} />
-              <div style={{ width: "12px", height: "12px", borderRadius: "50%", background: "#10b981" }} />
-            </div>
-            <span
-              style={{
-                fontFamily: "var(--font-mono)",
-                fontSize: "0.82rem",
-                color: "var(--text-muted)",
-                marginLeft: "0.5rem",
-                display: "flex",
-                alignItems: "center",
-                gap: "0.4rem",
-              }}
-            >
-              <Terminal size={14} color="var(--accent-cyan)" />
-              amine-bouaouda@ensam-casa:~
-            </span>
-          </div>
-
-          <button
-            onClick={onClose}
-            style={{ color: "var(--text-dim)", transition: "color 0.2s" }}
-            onMouseEnter={(e) => (e.currentTarget.style.color = "#fff")}
-            onMouseLeave={(e) => (e.currentTarget.style.color = "var(--text-dim)")}
-            aria-label="Close Terminal"
-          >
-            <X size={18} />
-          </button>
-        </div>
-
-        {/* Terminal Body */}
-        <div
-          style={{
-            flex: 1,
-            padding: "1.25rem",
-            overflowY: "auto",
-            fontFamily: "var(--font-mono)",
-            fontSize: "0.88rem",
-            lineHeight: 1.6,
-          }}
-        >
-          {/* Welcome Banner */}
-          <div style={{ marginBottom: "0.9rem" }}>
-            <span style={{ color: "var(--accent-cyan)", fontWeight: 700 }}>
-              {data.ui.terminal.welcomeTitle}
-            </span>
-            <br />
-            <span style={{ color: "var(--text-muted)", fontSize: "0.85rem" }}>
-              {data.ui.terminal.welcomeSubtitle}{" "}
-              <span style={{ color: "var(--accent-emerald)" }}>help</span>{" "}
-              {locale === "fr" ? "pour afficher les commandes disponibles." : "to list available commands."}
-            </span>
-          </div>
-
-          {history.map((item: TerminalHistoryItem, idx: number) => (
-            <div key={idx} style={{ marginBottom: "0.9rem" }}>
-              {item.command && (
-                <div style={{ color: "var(--accent-cyan)", marginBottom: "0.25rem" }}>
-                  <span style={{ color: "var(--accent-emerald)" }}>guest@amine-bouaouda</span>
-                  <span style={{ color: "var(--text-dim)" }}>:</span>
-                  <span style={{ color: "var(--accent-purple)" }}>~</span>$ {item.command}
-                </div>
-              )}
-              <div style={{ color: "#e2e8f0" }}>{item.output}</div>
-            </div>
-          ))}
-
-          {/* Prompt line */}
-          <form onSubmit={handleCommand} style={{ display: "flex", alignItems: "center", gap: "0.5rem" }}>
-            <span style={{ color: "var(--accent-emerald)" }}>guest@amine-bouaouda</span>
-            <span style={{ color: "var(--text-dim)" }}>:</span>
-            <span style={{ color: "var(--accent-purple)" }}>~</span>$
-            <input
-              ref={inputRef}
-              type="text"
-              value={inputVal}
-              onChange={(e) => setInputVal(e.target.value)}
-              placeholder={data.ui.terminal.inputPlaceholder}
-              style={{
-                flex: 1,
-                background: "transparent",
-                border: "none",
-                outline: "none",
-                color: "#fff",
-                fontFamily: "var(--font-mono)",
-                fontSize: "0.88rem",
-              }}
-            />
-          </form>
-          <div ref={terminalEndRef} />
-        </div>
-      </div>
-    </div>
-  );
-}
+            background: "rgba(255, 255
