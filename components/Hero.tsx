@@ -10,6 +10,8 @@ interface HeroProps {
   onOpenTerminal?: () => void;
 }
 
+const DISCORD_URL = "https://discord.gg/YOUR_INVITE"; // بدّله برابط السيرفر أو البروفيل ديالك
+
 function useCasablancaTime() {
   const [timeStr, setTimeStr] = useState<string>("");
 
@@ -40,6 +42,7 @@ export default function Hero({ onOpenTerminal }: HeroProps) {
   const { data } = useLanguage();
   const { personal, stats, ui } = data;
   const casablancaTime = useCasablancaTime();
+  const discordUrl = (personal as { discord?: string }).discord || DISCORD_URL;
 
   return (
     <section
@@ -60,7 +63,6 @@ export default function Hero({ onOpenTerminal }: HeroProps) {
                 <span className="pulse-dot" />
                 {personal.statusBadge}
               </span>
-
             </div>
 
             {/* Name */}
@@ -132,7 +134,7 @@ export default function Hero({ onOpenTerminal }: HeroProps) {
 
               <a
                 href={personal.resumeUrl}
-                download="CV_Amine_Bouaouda.pdf"
+                download="CV_DEV_OSIN.pdf"
                 id="hero-download-cv-btn"
                 className="btn-secondary"
               >
@@ -154,13 +156,13 @@ export default function Hero({ onOpenTerminal }: HeroProps) {
               </a>
 
               <a
-                href={personal.linkedin}
+                href={discordUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                id="hero-linkedin-btn"
+                id="hero-discord-btn"
                 className="btn-secondary"
               >
-                <LinkedinIcon size={17} /> LinkedIn
+                <DiscordIcon size={17} /> Discord
               </a>
             </div>
 
@@ -179,14 +181,15 @@ export default function Hero({ onOpenTerminal }: HeroProps) {
                 <GithubIcon size={16} /> GitHub
               </a>
               <a
-                href={personal.linkedin}
+                href={discordUrl}
                 target="_blank"
                 rel="noopener noreferrer"
+                id="hero-discord-link"
                 style={{ display: "flex", alignItems: "center", gap: "0.35rem", color: "var(--text-muted)", transition: "color 0.2s" }}
                 onMouseEnter={(e) => (e.currentTarget.style.color = "var(--accent-cyan)")}
                 onMouseLeave={(e) => (e.currentTarget.style.color = "var(--text-muted)")}
               >
-                <LinkedinIcon size={16} /> LinkedIn
+                <DiscordIcon size={16} /> Discord
               </a>
             </div>
           </div>
@@ -316,37 +319,37 @@ export default function Hero({ onOpenTerminal }: HeroProps) {
                 <span>{personal.statusActivity}</span>
               </div>
 
-{/* Feature Badges Grid */}
-<div
-  style={{
-    display: "grid",
-    gridTemplateColumns: "1fr",
-    gap: "0.55rem",
-    marginBottom: "1.5rem",
-    paddingTop: "1rem",
-    borderTop: "1px solid var(--border-subtle)",
-  }}
->
-  <div style={{ display: "flex", alignItems: "center", gap: "0.35rem", fontSize: "0.74rem", color: "var(--text-muted)", minWidth: 0 }}>
-    <CheckCircle2 size={14} color="var(--accent-cyan)" style={{ flexShrink: 0 }} />
-    <span style={{ whiteSpace: "nowrap" }}>{ui.hero.badgeDistributed}test</span>
-  </div>
-  <div style={{ display: "flex", alignItems: "center", gap: "0.35rem", fontSize: "0.74rem", color: "var(--text-muted)", minWidth: 0 }}>
-    <CheckCircle2 size={14} color="var(--accent-purple)" style={{ flexShrink: 0 }} />
-    <span style={{ whiteSpace: "nowrap" }}>{ui.hero.badgeML}</span>
-  </div>
-  <div style={{ display: "flex", alignItems: "center", gap: "0.35rem", fontSize: "0.74rem", color: "var(--text-muted)", minWidth: 0 }}>
-    <CheckCircle2 size={14} color="var(--accent-blue)" style={{ flexShrink: 0 }} />
-    <span style={{ whiteSpace: "nowrap" }}>{ui.hero.badgeFullstack}</span>
-  </div>
-</div>
+              {/* Feature Badges Grid */}
+              <div
+                style={{
+                  display: "grid",
+                  gridTemplateColumns: "1fr",
+                  gap: "0.55rem",
+                  marginBottom: "1.5rem",
+                  paddingTop: "1rem",
+                  borderTop: "1px solid var(--border-subtle)",
+                }}
+              >
+                <div style={{ display: "flex", alignItems: "center", gap: "0.35rem", fontSize: "0.74rem", color: "var(--text-muted)", minWidth: 0 }}>
+                  <CheckCircle2 size={14} color="var(--accent-cyan)" style={{ flexShrink: 0 }} />
+                  <span style={{ whiteSpace: "nowrap" }}>{ui.hero.badgeDistributed}</span>
+                </div>
+                <div style={{ display: "flex", alignItems: "center", gap: "0.35rem", fontSize: "0.74rem", color: "var(--text-muted)", minWidth: 0 }}>
+                  <CheckCircle2 size={14} color="var(--accent-purple)" style={{ flexShrink: 0 }} />
+                  <span style={{ whiteSpace: "nowrap" }}>{ui.hero.badgeML}</span>
+                </div>
+                <div style={{ display: "flex", alignItems: "center", gap: "0.35rem", fontSize: "0.74rem", color: "var(--text-muted)", minWidth: 0 }}>
+                  <CheckCircle2 size={14} color="var(--accent-blue)" style={{ flexShrink: 0 }} />
+                  <span style={{ whiteSpace: "nowrap" }}>{ui.hero.badgeFullstack}</span>
+                </div>
+              </div>
 
               {/* Terminal Launcher Trigger Footer */}
               {onOpenTerminal && (
                 <button
                   onClick={onOpenTerminal}
                   id="hero-launch-cli-btn"
-                  title="Open AmineOS Interactive Terminal"
+                  title="Open DEV OSIN Interactive Terminal"
                   style={{
                     width: "100%",
                     display: "flex",
