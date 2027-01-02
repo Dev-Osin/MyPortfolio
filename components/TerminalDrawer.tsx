@@ -150,7 +150,7 @@ export default function TerminalDrawer({ isOpen, onClose }: TerminalDrawerProps)
           <div>
             📧 Email: {data.personal.email}
             <br />
-            💼 Discord: {data.personal.Discord}
+            💼 Discord: {data.personal.discord}
             <br />
             🐙 GitHub: {data.personal.github}
           </div>
@@ -247,7 +247,7 @@ export default function TerminalDrawer({ isOpen, onClose }: TerminalDrawerProps)
               }}
             >
               <Terminal size={14} color="var(--accent-cyan)" />
-              amine-bouaouda@ensam-casa:~
+              dev-osin@marrakech:~
             </span>
           </div>
 
@@ -290,7 +290,7 @@ export default function TerminalDrawer({ isOpen, onClose }: TerminalDrawerProps)
             <div key={idx} style={{ marginBottom: "0.9rem" }}>
               {item.command && (
                 <div style={{ color: "var(--accent-cyan)", marginBottom: "0.25rem" }}>
-                  <span style={{ color: "var(--accent-emerald)" }}>guest@amine-bouaouda</span>
+                  <span style={{ color: "var(--accent-emerald)" }}>guest@dev-osin</span>
                   <span style={{ color: "var(--text-dim)" }}>:</span>
                   <span style={{ color: "var(--accent-purple)" }}>~</span>$ {item.command}
                 </div>
@@ -301,7 +301,7 @@ export default function TerminalDrawer({ isOpen, onClose }: TerminalDrawerProps)
 
           {/* Prompt line */}
           <form onSubmit={handleCommand} style={{ display: "flex", alignItems: "center", gap: "0.5rem" }}>
-            <span style={{ color: "var(--accent-emerald)" }}>guest@amine-bouaouda</span>
+            <span style={{ color: "var(--accent-emerald)" }}>guest@dev-osin</span>
             <span style={{ color: "var(--text-dim)" }}>:</span>
             <span style={{ color: "var(--accent-purple)" }}>~</span>$
             <input
