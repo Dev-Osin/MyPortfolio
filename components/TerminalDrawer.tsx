@@ -51,21 +51,21 @@ export default function TerminalDrawer({ isOpen, onClose }: TerminalDrawerProps)
               {data.ui.terminal.commandsTitle}
             </span>
             <br />
-- <strong style={{ color: "#38bdf8" }}>about</strong> : {data.ui.terminal.cmdAbout}
+            • <strong style={{ color: "#38bdf8" }}>about</strong> : {data.ui.terminal.cmdAbout}
             <br />
-- <strong style={{ color: "#38bdf8" }}>ensam</strong> : {data.ui.terminal.cmdEnsam}
+            • <strong style={{ color: "#38bdf8" }}>ensam</strong> : {data.ui.terminal.cmdEnsam}
             <br />
-- <strong style={{ color: "#38bdf8" }}>skills</strong> : {data.ui.terminal.cmdSkills}
+            • <strong style={{ color: "#38bdf8" }}>skills</strong> : {data.ui.terminal.cmdSkills}
             <br />
-- <strong style={{ color: "#38bdf8" }}>projects</strong> : {data.ui.terminal.cmdProjects}
+            • <strong style={{ color: "#38bdf8" }}>projects</strong> : {data.ui.terminal.cmdProjects}
             <br />
-- <strong style={{ color: "#38bdf8" }}>hadoop</strong> : {data.ui.terminal.cmdHadoop}
+            • <strong style={{ color: "#38bdf8" }}>hadoop</strong> : {data.ui.terminal.cmdHadoop}
             <br />
-- <strong style={{ color: "#38bdf8" }}>contact</strong> : {data.ui.terminal.cmdContact}
+            • <strong style={{ color: "#38bdf8" }}>contact</strong> : {data.ui.terminal.cmdContact}
             <br />
-- <strong style={{ color: "#38bdf8" }}>clear</strong> : {data.ui.terminal.cmdClear}
+            • <strong style={{ color: "#38bdf8" }}>clear</strong> : {data.ui.terminal.cmdClear}
             <br />
-- <strong style={{ color: "#38bdf8" }}>exit</strong> : {data.ui.terminal.cmdExit}
+            • <strong style={{ color: "#38bdf8" }}>exit</strong> : {data.ui.terminal.cmdExit}
           </div>
         );
         break;
