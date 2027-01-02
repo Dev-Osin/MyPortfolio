@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import { Mail, Copy, Check, Send, MapPin } from "lucide-react";
-import { GithubIcon, LinkedinIcon } from "@/components/Icons";
+import { GithubIcon, DiscordIcon } from "@/components/Icons";
 
 export default function Contact() {
   const { data } = useLanguage();
